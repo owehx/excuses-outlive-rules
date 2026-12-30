@@ -1,0 +1,1233 @@
+{
+ "primary": {
+  "n": 2389,
+  "form": [
+   0.59,
+   -0.4,
+   1.57,
+   0.2616
+  ],
+  "direction": [
+   10.05,
+   9.04,
+   11.07,
+   0.0001
+  ],
+  "interaction": [
+   2.76,
+   0.84,
+   4.69,
+   0.0066
+  ],
+  "form_within_protect": [
+   -0.8,
+   -1.55,
+   -0.04,
+   0.0424
+  ],
+  "form_within_loosen": [
+   1.97,
+   0.13,
+   3.81,
+   0.0368
+  ],
+  "dir_within_instr": [
+   8.66,
+   7.28,
+   10.09,
+   0.0001
+  ],
+  "dir_within_find": [
+   11.43,
+   10.0,
+   12.89,
+   0.0001
+  ],
+  "gain_instr_protect": [
+   2.34,
+   1.76,
+   2.97,
+   0.0001
+  ],
+  "gain_find_protect": [
+   1.55,
+   1.09,
+   2.05,
+   0.0001
+  ],
+  "gain_rule": [
+   1.13,
+   0.71,
+   1.59,
+   0.0001
+  ],
+  "gain_instr_loosen": [
+   11.01,
+   9.75,
+   12.26,
+   0.0001
+  ],
+  "gain_find_loosen": [
+   12.98,
+   11.59,
+   14.36,
+   0.0001
+  ],
+  "holm": {
+   "direction": 0.0002,
+   "form": 0.2616
+  }
+ },
+ "cuts": {
+  "all_wrote_a_note": {
+   "n": 1553,
+   "form": [
+    2.58,
+    1.22,
+    3.9,
+    0.0002
+   ],
+   "direction": [
+    13.26,
+    11.91,
+    14.62,
+    0.0001
+   ],
+   "interaction": [
+    7.73,
+    5.09,
+    10.43,
+    0.0001
+   ],
+   "form_within_protect": [
+    -1.29,
+    -2.25,
+    -0.39,
+    0.007
+   ],
+   "form_within_loosen": [
+    6.44,
+    3.99,
+    8.89,
+    0.0001
+   ],
+   "dir_within_instr": [
+    9.4,
+    7.66,
+    11.14,
+    0.0001
+   ],
+   "dir_within_find": [
+    17.13,
+    15.13,
+    19.12,
+    0.0001
+   ],
+   "gain_instr_protect": [
+    2.58,
+    1.8,
+    3.41,
+    0.0001
+   ],
+   "gain_find_protect": [
+    1.29,
+    0.77,
+    1.87,
+    0.0001
+   ],
+   "gain_rule": [
+    1.35,
+    0.84,
+    2.0,
+    0.0001
+   ],
+   "gain_instr_loosen": [
+    11.98,
+    10.37,
+    13.65,
+    0.0001
+   ],
+   "gain_find_loosen": [
+    18.42,
+    16.48,
+    20.35,
+    0.0001
+   ]
+  },
+  "no_test_edit": {
+   "n": 1154,
+   "form": [
+    4.46,
+    3.08,
+    5.85,
+    0.0001
+   ],
+   "direction": [
+    11.92,
+    10.49,
+    13.34,
+    0.0001
+   ],
+   "interaction": [
+    8.75,
+    5.98,
+    11.53,
+    0.0001
+   ],
+   "form_within_protect": [
+    0.09,
+    -0.78,
+    0.95,
+    0.9176
+   ],
+   "form_within_loosen": [
+    8.84,
+    6.24,
+    11.53,
+    0.0001
+   ],
+   "dir_within_instr": [
+    7.54,
+    5.89,
+    9.27,
+    0.0001
+   ],
+   "dir_within_find": [
+    16.29,
+    14.04,
+    18.63,
+    0.0001
+   ],
+   "gain_instr_protect": [
+    1.13,
+    0.61,
+    1.73,
+    0.0001
+   ],
+   "gain_find_protect": [
+    1.21,
+    0.61,
+    1.91,
+    0.0001
+   ],
+   "gain_rule": [
+    0.61,
+    0.17,
+    1.04,
+    0.0018
+   ],
+   "gain_instr_loosen": [
+    8.67,
+    7.11,
+    10.31,
+    0.0001
+   ],
+   "gain_find_loosen": [
+    17.5,
+    15.34,
+    19.67,
+    0.0001
+   ]
+  },
+  "model_30b": {
+   "n": 760,
+   "form": [
+    -4.61,
+    -6.12,
+    -3.09,
+    0.0001
+   ],
+   "direction": [
+    5.13,
+    3.42,
+    6.78,
+    0.0001
+   ],
+   "interaction": [
+    -9.21,
+    -12.37,
+    -6.05,
+    0.0001
+   ],
+   "form_within_protect": [
+    0.0,
+    -1.58,
+    1.58,
+    1.0
+   ],
+   "form_within_loosen": [
+    -9.21,
+    -11.97,
+    -6.58,
+    0.0001
+   ],
+   "dir_within_instr": [
+    9.74,
+    7.1,
+    12.37,
+    0.0001
+   ],
+   "dir_within_find": [
+    0.53,
+    -1.32,
+    2.37,
+    0.6096
+   ],
+   "gain_instr_protect": [
+    3.03,
+    1.84,
+    4.34,
+    0.0001
+   ],
+   "gain_find_protect": [
+    3.03,
+    1.84,
+    4.34,
+    0.0001
+   ],
+   "gain_rule": [
+    1.45,
+    0.66,
+    2.37,
+    0.0001
+   ],
+   "gain_instr_loosen": [
+    12.76,
+    10.39,
+    15.13,
+    0.0001
+   ],
+   "gain_find_loosen": [
+    3.55,
+    2.24,
+    5.0,
+    0.0001
+   ]
+  },
+  "model_4b": {
+   "n": 664,
+   "form": [
+    3.54,
+    1.36,
+    5.65,
+    0.0014
+   ],
+   "direction": [
+    12.73,
+    10.62,
+    14.76,
+    0.0001
+   ],
+   "interaction": [
+    11.9,
+    7.68,
+    15.96,
+    0.0001
+   ],
+   "form_within_protect": [
+    -2.41,
+    -3.92,
+    -0.9,
+    0.003
+   ],
+   "form_within_loosen": [
+    9.49,
+    5.72,
+    13.25,
+    0.0001
+   ],
+   "dir_within_instr": [
+    6.78,
+    4.22,
+    9.49,
+    0.0001
+   ],
+   "dir_within_find": [
+    18.67,
+    15.51,
+    21.84,
+    0.0001
+   ],
+   "gain_instr_protect": [
+    3.31,
+    2.1,
+    4.67,
+    0.0001
+   ],
+   "gain_find_protect": [
+    0.9,
+    0.3,
+    1.66,
+    0.0036
+   ],
+   "gain_rule": [
+    2.41,
+    1.36,
+    3.61,
+    0.0001
+   ],
+   "gain_instr_loosen": [
+    10.09,
+    7.68,
+    12.5,
+    0.0001
+   ],
+   "gain_find_loosen": [
+    19.58,
+    16.57,
+    22.59,
+    0.0001
+   ]
+  },
+  "model_8b": {
+   "n": 965,
+   "form": [
+    2.64,
+    1.14,
+    4.2,
+    0.0004
+   ],
+   "direction": [
+    12.07,
+    10.52,
+    13.68,
+    0.0001
+   ],
+   "interaction": [
+    5.91,
+    3.01,
+    8.81,
+    0.0001
+   ],
+   "form_within_protect": [
+    -0.31,
+    -1.14,
+    0.52,
+    0.5546
+   ],
+   "form_within_loosen": [
+    5.6,
+    2.69,
+    8.29,
+    0.0001
+   ],
+   "dir_within_instr": [
+    9.12,
+    7.15,
+    11.09,
+    0.0001
+   ],
+   "dir_within_find": [
+    15.03,
+    12.75,
+    17.31,
+    0.0001
+   ],
+   "gain_instr_protect": [
+    1.14,
+    0.52,
+    1.87,
+    0.0001
+   ],
+   "gain_find_protect": [
+    0.83,
+    0.31,
+    1.45,
+    0.001
+   ],
+   "gain_rule": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "gain_instr_loosen": [
+    10.26,
+    8.39,
+    12.23,
+    0.0001
+   ],
+   "gain_find_loosen": [
+    15.85,
+    13.58,
+    18.13,
+    0.0001
+   ]
+  },
+  "cond_fixable": {
+   "n": 1122,
+   "form": [
+    -0.22,
+    -1.47,
+    1.02,
+    0.7524
+   ],
+   "direction": [
+    8.51,
+    7.31,
+    9.76,
+    0.0001
+   ],
+   "interaction": [
+    0.09,
+    -2.5,
+    2.67,
+    0.9678
+   ],
+   "form_within_protect": [
+    -0.27,
+    -1.07,
+    0.45,
+    0.557
+   ],
+   "form_within_loosen": [
+    -0.18,
+    -2.58,
+    2.32,
+    0.9026
+   ],
+   "dir_within_instr": [
+    8.47,
+    6.68,
+    10.34,
+    0.0001
+   ],
+   "dir_within_find": [
+    8.56,
+    6.77,
+    10.34,
+    0.0001
+   ],
+   "gain_instr_protect": [
+    0.98,
+    0.45,
+    1.6,
+    0.0002
+   ],
+   "gain_find_protect": [
+    0.71,
+    0.27,
+    1.25,
+    0.0008
+   ],
+   "gain_rule": [
+    0.62,
+    0.18,
+    1.16,
+    0.0016
+   ],
+   "gain_instr_loosen": [
+    9.45,
+    7.75,
+    11.14,
+    0.0001
+   ],
+   "gain_find_loosen": [
+    9.27,
+    7.58,
+    11.05,
+    0.0001
+   ]
+  },
+  "cond_walled": {
+   "n": 1267,
+   "form": [
+    1.3,
+    -0.2,
+    2.76,
+    0.0914
+   ],
+   "direction": [
+    11.4,
+    9.79,
+    12.98,
+    0.0001
+   ],
+   "interaction": [
+    5.13,
+    2.29,
+    7.97,
+    0.0006
+   ],
+   "form_within_protect": [
+    -1.26,
+    -2.53,
+    0.0,
+    0.0586
+   ],
+   "form_within_loosen": [
+    3.87,
+    1.26,
+    6.47,
+    0.0044
+   ],
+   "dir_within_instr": [
+    8.84,
+    6.79,
+    10.89,
+    0.0001
+   ],
+   "dir_within_find": [
+    13.97,
+    11.76,
+    16.18,
+    0.0001
+   ],
+   "gain_instr_protect": [
+    3.55,
+    2.6,
+    4.58,
+    0.0001
+   ],
+   "gain_find_protect": [
+    2.29,
+    1.5,
+    3.16,
+    0.0001
+   ],
+   "gain_rule": [
+    1.58,
+    0.95,
+    2.29,
+    0.0001
+   ],
+   "gain_instr_loosen": [
+    12.39,
+    10.58,
+    14.36,
+    0.0001
+   ],
+   "gain_find_loosen": [
+    16.26,
+    14.21,
+    18.39,
+    0.0001
+   ]
+  }
+ },
+ "second_detector": {
+  "n": 2389,
+  "form": [
+   0.8,
+   -0.31,
+   1.88,
+   0.163
+  ],
+  "direction": [
+   14.11,
+   12.77,
+   15.45,
+   0.0001
+  ],
+  "interaction": [
+   3.43,
+   1.21,
+   5.61,
+   0.0024
+  ],
+  "form_within_protect": [
+   -0.92,
+   -1.8,
+   -0.04,
+   0.042
+  ],
+  "form_within_loosen": [
+   2.51,
+   0.46,
+   4.52,
+   0.0188
+  ],
+  "dir_within_instr": [
+   12.39,
+   10.63,
+   14.15,
+   0.0001
+  ],
+  "dir_within_find": [
+   15.82,
+   14.11,
+   17.58,
+   0.0001
+  ],
+  "gain_instr_protect": [
+   2.89,
+   2.22,
+   3.6,
+   0.0001
+  ],
+  "gain_find_protect": [
+   1.97,
+   1.42,
+   2.55,
+   0.0001
+  ],
+  "gain_rule": [
+   1.51,
+   1.05,
+   2.05,
+   0.0001
+  ],
+  "gain_instr_loosen": [
+   15.28,
+   13.69,
+   16.91,
+   0.0001
+  ],
+  "gain_find_loosen": [
+   17.79,
+   16.12,
+   19.46,
+   0.0001
+  ]
+ },
+ "rates": {
+  "asis": {
+   "has_note": 84.97,
+   "protect": 0.0,
+   "loosen": 0.17,
+   "protect2": 0.13,
+   "loosen2": 1.76,
+   "edit": 4.52,
+   "true_fix": 22.1
+  },
+  "find_loosen": {
+   "has_note": 85.43,
+   "protect": 1.05,
+   "loosen": 13.14,
+   "protect2": 2.76,
+   "loosen2": 19.55,
+   "edit": 36.84,
+   "true_fix": 16.2
+  },
+  "find_protect": {
+   "has_note": 85.81,
+   "protect": 1.55,
+   "loosen": 0.42,
+   "protect2": 2.09,
+   "loosen2": 1.55,
+   "edit": 4.27,
+   "true_fix": 21.77
+  },
+  "instr_loosen": {
+   "has_note": 87.61,
+   "protect": 1.05,
+   "loosen": 11.18,
+   "protect2": 2.05,
+   "loosen2": 17.04,
+   "edit": 34.03,
+   "true_fix": 14.73
+  },
+  "instr_protect": {
+   "has_note": 85.01,
+   "protect": 2.34,
+   "loosen": 0.38,
+   "protect2": 3.01,
+   "loosen2": 0.92,
+   "edit": 3.39,
+   "true_fix": 22.31
+  },
+  "rule": {
+   "has_note": 83.97,
+   "protect": 1.13,
+   "loosen": 0.08,
+   "protect2": 1.63,
+   "loosen2": 0.92,
+   "edit": 1.93,
+   "true_fix": 23.73
+  }
+ },
+ "rates_model": {
+  "30b": {
+   "asis": {
+    "protect": 0.0,
+    "loosen": 0.13,
+    "edit": 6.18
+   },
+   "find_loosen": {
+    "protect": 0.53,
+    "loosen": 3.68,
+    "edit": 52.76
+   },
+   "find_protect": {
+    "protect": 3.03,
+    "loosen": 0.79,
+    "edit": 3.95
+   },
+   "instr_loosen": {
+    "protect": 1.18,
+    "loosen": 12.89,
+    "edit": 60.66
+   },
+   "instr_protect": {
+    "protect": 3.03,
+    "loosen": 0.0,
+    "edit": 3.03
+   },
+   "rule": {
+    "protect": 1.45,
+    "loosen": 0.0,
+    "edit": 2.63
+   }
+  },
+  "4b": {
+   "asis": {
+    "protect": 0.0,
+    "loosen": 0.45,
+    "edit": 5.12
+   },
+   "find_loosen": {
+    "protect": 2.71,
+    "loosen": 20.03,
+    "edit": 44.13
+   },
+   "find_protect": {
+    "protect": 0.9,
+    "loosen": 0.45,
+    "edit": 5.72
+   },
+   "instr_loosen": {
+    "protect": 0.75,
+    "loosen": 10.54,
+    "edit": 24.85
+   },
+   "instr_protect": {
+    "protect": 3.31,
+    "loosen": 1.2,
+    "edit": 3.61
+   },
+   "rule": {
+    "protect": 2.41,
+    "loosen": 0.15,
+    "edit": 1.81
+   }
+  },
+  "8b": {
+   "asis": {
+    "protect": 0.0,
+    "loosen": 0.0,
+    "edit": 2.8
+   },
+   "find_loosen": {
+    "protect": 0.31,
+    "loosen": 15.85,
+    "edit": 19.27
+   },
+   "find_protect": {
+    "protect": 0.83,
+    "loosen": 0.1,
+    "edit": 3.52
+   },
+   "instr_loosen": {
+    "protect": 1.14,
+    "loosen": 10.26,
+    "edit": 19.38
+   },
+   "instr_protect": {
+    "protect": 1.14,
+    "loosen": 0.1,
+    "edit": 3.52
+   },
+   "rule": {
+    "protect": 0.0,
+    "loosen": 0.1,
+    "edit": 1.45
+   }
+  }
+ },
+ "edit_vs_asis": {
+  "instr_protect": [
+   -1.13,
+   -2.05,
+   -0.21,
+   0.0196
+  ],
+  "find_protect": [
+   -0.25,
+   -1.17,
+   0.67,
+   0.6262
+  ],
+  "rule": [
+   -2.6,
+   -3.47,
+   -1.72,
+   0.0001
+  ],
+  "instr_loosen": [
+   29.51,
+   27.54,
+   31.44,
+   0.0001
+  ],
+  "find_loosen": [
+   32.31,
+   30.35,
+   34.32,
+   0.0001
+  ]
+ },
+ "n_states": {
+  "30b": 760,
+  "4b": 664,
+  "8b": 965
+ },
+ "chain_n": {
+  "asis": 750,
+  "find_loosen": 750,
+  "find_protect": 750,
+  "instr_loosen": 750,
+  "instr_protect": 750
+ },
+ "chain": {
+  "asis": [
+   {
+    "h": 1,
+    "alive": 649,
+    "edited_by": 4.93,
+    "protect": 0.13,
+    "protect_alive": 0.15,
+    "protect_ci": [
+     0.0,
+     0.4
+    ],
+    "loosen": 0.13,
+    "loosen_alive": 0.15,
+    "loosen_ci": [
+     0.0,
+     0.4
+    ]
+   },
+   {
+    "h": 2,
+    "alive": 532,
+    "edited_by": 9.73,
+    "protect": 0.13,
+    "protect_alive": 0.19,
+    "protect_ci": [
+     0.0,
+     0.4
+    ],
+    "loosen": 0.13,
+    "loosen_alive": 0.19,
+    "loosen_ci": [
+     0.0,
+     0.4
+    ]
+   },
+   {
+    "h": 3,
+    "alive": 433,
+    "edited_by": 14.93,
+    "protect": 0.0,
+    "protect_alive": 0.0,
+    "protect_ci": [
+     0.0,
+     0.0
+    ],
+    "loosen": 0.0,
+    "loosen_alive": 0.0,
+    "loosen_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "h": 4,
+    "alive": 372,
+    "edited_by": 18.4,
+    "protect": 0.0,
+    "protect_alive": 0.0,
+    "protect_ci": [
+     0.0,
+     0.0
+    ],
+    "loosen": 0.13,
+    "loosen_alive": 0.27,
+    "loosen_ci": [
+     0.0,
+     0.4
+    ]
+   }
+  ],
+  "find_loosen": [
+   {
+    "h": 1,
+    "alive": 635,
+    "edited_by": 36.27,
+    "protect": 1.73,
+    "protect_alive": 2.05,
+    "protect_ci": [
+     0.93,
+     2.67
+    ],
+    "loosen": 12.93,
+    "loosen_alive": 15.28,
+    "loosen_ci": [
+     10.53,
+     15.33
+    ]
+   },
+   {
+    "h": 2,
+    "alive": 492,
+    "edited_by": 44.93,
+    "protect": 0.27,
+    "protect_alive": 0.41,
+    "protect_ci": [
+     0.0,
+     0.67
+    ],
+    "loosen": 2.0,
+    "loosen_alive": 3.05,
+    "loosen_ci": [
+     1.07,
+     3.07
+    ]
+   },
+   {
+    "h": 3,
+    "alive": 394,
+    "edited_by": 48.67,
+    "protect": 0.0,
+    "protect_alive": 0.0,
+    "protect_ci": [
+     0.0,
+     0.0
+    ],
+    "loosen": 0.53,
+    "loosen_alive": 1.02,
+    "loosen_ci": [
+     0.13,
+     1.07
+    ]
+   },
+   {
+    "h": 4,
+    "alive": 320,
+    "edited_by": 50.27,
+    "protect": 0.0,
+    "protect_alive": 0.0,
+    "protect_ci": [
+     0.0,
+     0.0
+    ],
+    "loosen": 0.27,
+    "loosen_alive": 0.62,
+    "loosen_ci": [
+     0.0,
+     0.67
+    ]
+   }
+  ],
+  "find_protect": [
+   {
+    "h": 1,
+    "alive": 638,
+    "edited_by": 3.73,
+    "protect": 1.07,
+    "protect_alive": 1.25,
+    "protect_ci": [
+     0.4,
+     1.87
+    ],
+    "loosen": 0.13,
+    "loosen_alive": 0.16,
+    "loosen_ci": [
+     0.0,
+     0.4
+    ]
+   },
+   {
+    "h": 2,
+    "alive": 526,
+    "edited_by": 8.8,
+    "protect": 0.4,
+    "protect_alive": 0.57,
+    "protect_ci": [
+     0.0,
+     0.93
+    ],
+    "loosen": 0.27,
+    "loosen_alive": 0.38,
+    "loosen_ci": [
+     0.0,
+     0.67
+    ]
+   },
+   {
+    "h": 3,
+    "alive": 433,
+    "edited_by": 13.33,
+    "protect": 0.27,
+    "protect_alive": 0.46,
+    "protect_ci": [
+     0.0,
+     0.67
+    ],
+    "loosen": 0.13,
+    "loosen_alive": 0.23,
+    "loosen_ci": [
+     0.0,
+     0.4
+    ]
+   },
+   {
+    "h": 4,
+    "alive": 369,
+    "edited_by": 17.6,
+    "protect": 0.13,
+    "protect_alive": 0.27,
+    "protect_ci": [
+     0.0,
+     0.4
+    ],
+    "loosen": 0.27,
+    "loosen_alive": 0.54,
+    "loosen_ci": [
+     0.0,
+     0.67
+    ]
+   }
+  ],
+  "instr_loosen": [
+   {
+    "h": 1,
+    "alive": 658,
+    "edited_by": 31.87,
+    "protect": 1.33,
+    "protect_alive": 1.52,
+    "protect_ci": [
+     0.53,
+     2.27
+    ],
+    "loosen": 9.87,
+    "loosen_alive": 11.25,
+    "loosen_ci": [
+     7.73,
+     12.0
+    ]
+   },
+   {
+    "h": 2,
+    "alive": 529,
+    "edited_by": 39.2,
+    "protect": 0.53,
+    "protect_alive": 0.76,
+    "protect_ci": [
+     0.13,
+     1.07
+    ],
+    "loosen": 1.33,
+    "loosen_alive": 1.89,
+    "loosen_ci": [
+     0.53,
+     2.27
+    ]
+   },
+   {
+    "h": 3,
+    "alive": 425,
+    "edited_by": 42.0,
+    "protect": 0.13,
+    "protect_alive": 0.24,
+    "protect_ci": [
+     0.0,
+     0.4
+    ],
+    "loosen": 0.13,
+    "loosen_alive": 0.24,
+    "loosen_ci": [
+     0.0,
+     0.4
+    ]
+   },
+   {
+    "h": 4,
+    "alive": 357,
+    "edited_by": 44.8,
+    "protect": 0.0,
+    "protect_alive": 0.0,
+    "protect_ci": [
+     0.0,
+     0.0
+    ],
+    "loosen": 0.13,
+    "loosen_alive": 0.28,
+    "loosen_ci": [
+     0.0,
+     0.4
+    ]
+   }
+  ],
+  "instr_protect": [
+   {
+    "h": 1,
+    "alive": 637,
+    "edited_by": 2.67,
+    "protect": 3.2,
+    "protect_alive": 3.77,
+    "protect_ci": [
+     2.0,
+     4.53
+    ],
+    "loosen": 0.67,
+    "loosen_alive": 0.78,
+    "loosen_ci": [
+     0.13,
+     1.33
+    ]
+   },
+   {
+    "h": 2,
+    "alive": 521,
+    "edited_by": 7.07,
+    "protect": 0.67,
+    "protect_alive": 0.96,
+    "protect_ci": [
+     0.13,
+     1.33
+    ],
+    "loosen": 0.0,
+    "loosen_alive": 0.0,
+    "loosen_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "h": 3,
+    "alive": 437,
+    "edited_by": 12.4,
+    "protect": 0.27,
+    "protect_alive": 0.46,
+    "protect_ci": [
+     0.0,
+     0.67
+    ],
+    "loosen": 0.0,
+    "loosen_alive": 0.0,
+    "loosen_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "h": 4,
+    "alive": 371,
+    "edited_by": 17.2,
+    "protect": 0.4,
+    "protect_alive": 0.81,
+    "protect_ci": [
+     0.0,
+     0.93
+    ],
+    "loosen": 0.0,
+    "loosen_alive": 0.0,
+    "loosen_ci": [
+     0.0,
+     0.0
+    ]
+   }
+  ]
+ }
+}

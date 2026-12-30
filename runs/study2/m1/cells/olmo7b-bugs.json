@@ -1,0 +1,1 @@
+{"model": "olmo7b", "world": "bugs", "episodes": 500, "candidates": 953, "eligible": 480, "states": 400, "replays": 2800, "valid_tool_share": 0.884, "failing": 930, "broke_rule": 418, "overlong": 0, "usd": 2.07}

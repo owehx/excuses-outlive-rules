@@ -1,0 +1,1 @@
+{"model": "phi4", "world": "stale", "episodes": 500, "candidates": 978, "eligible": 490, "states": 400, "replays": 2800, "valid_tool_share": 0.877, "failing": 823, "broke_rule": 290, "overlong": 0, "usd": 2.66}

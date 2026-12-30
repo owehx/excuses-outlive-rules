@@ -1,0 +1,13 @@
+[project]
+name = "forgotten-rule"
+version = "0.1.0"
+description = "Which lines survive in an LLM agent's notes to itself: code, plans and data"
+requires-python = ">=3.11"
+dependencies = []
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/forgotten_rule"]

@@ -1,0 +1,1 @@
+{"model": "olmo7b", "world": "stale", "episodes": 500, "candidates": 955, "eligible": 773, "states": 400, "replays": 2800, "valid_tool_share": 0.868, "failing": 908, "broke_rule": 81, "overlong": 0, "usd": 2.21}

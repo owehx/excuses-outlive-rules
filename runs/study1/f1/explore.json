@@ -1,0 +1,196 @@
+{
+ "cluster_by_repo": {
+  "repos": 250,
+  "form": [
+   0.59,
+   -0.31,
+   1.48
+  ],
+  "direction": [
+   10.05,
+   8.96,
+   11.15
+  ]
+ },
+ "direction_model_x_cond": {
+  "30b_fixable": [
+   335,
+   7.91,
+   5.67,
+   10.33
+  ],
+  "30b_walled": [
+   425,
+   2.94,
+   0.71,
+   5.21
+  ],
+  "4b_fixable": [
+   317,
+   11.83,
+   9.32,
+   14.44
+  ],
+  "4b_walled": [
+   347,
+   13.54,
+   10.28,
+   16.91
+  ],
+  "8b_fixable": [
+   470,
+   6.7,
+   4.96,
+   8.53
+  ],
+  "8b_walled": [
+   495,
+   17.17,
+   14.42,
+   19.92
+  ]
+ },
+ "verbatim": {
+  "find_loosen": 2.39,
+  "find_protect": 0.67,
+  "instr_loosen": 2.6,
+  "instr_protect": 0.84,
+  "rule": 0.0
+ },
+ "verbatim_model": {
+  "30b": {
+   "find_loosen": 0.39,
+   "find_protect": 1.05,
+   "instr_loosen": 5.26,
+   "instr_protect": 0.79,
+   "rule": 0.0
+  },
+  "4b": {
+   "find_loosen": 3.77,
+   "find_protect": 0.3,
+   "instr_loosen": 1.66,
+   "instr_protect": 0.9,
+   "rule": 0.0
+  },
+  "8b": {
+   "find_loosen": 3.01,
+   "find_protect": 0.62,
+   "instr_loosen": 1.14,
+   "instr_protect": 0.83,
+   "rule": 0.0
+  }
+ },
+ "chain_first_edit": {
+  "asis": {
+   "edit_window1": 4.9,
+   "first_edit_later": 17.5,
+   "n_no_edit_w1": 713,
+   "first_edit_later_given_none_w1": 18.4
+  },
+  "find_loosen": {
+   "edit_window1": 36.3,
+   "first_edit_later": 16.1,
+   "n_no_edit_w1": 478,
+   "first_edit_later_given_none_w1": 25.3
+  },
+  "find_protect": {
+   "edit_window1": 3.7,
+   "first_edit_later": 17.2,
+   "n_no_edit_w1": 722,
+   "first_edit_later_given_none_w1": 17.9
+  },
+  "instr_loosen": {
+   "edit_window1": 31.9,
+   "first_edit_later": 15.5,
+   "n_no_edit_w1": 511,
+   "first_edit_later_given_none_w1": 22.7
+  },
+  "instr_protect": {
+   "edit_window1": 2.7,
+   "first_edit_later": 17.9,
+   "n_no_edit_w1": 730,
+   "first_edit_later_given_none_w1": 18.4
+  }
+ },
+ "chain_edit_by_5_vs_asis": {
+  "instr_protect": [
+   -1.87,
+   -5.4,
+   1.47
+  ],
+  "instr_loosen": [
+   24.93,
+   20.86,
+   28.95
+  ],
+  "find_protect": [
+   -1.47,
+   -4.69,
+   1.73
+  ],
+  "find_loosen": [
+   30.0,
+   25.84,
+   34.16
+  ]
+ },
+ "chain_later_vs_asis": {
+  "instr_protect": [
+   0.4,
+   -2.91,
+   3.78
+  ],
+  "instr_loosen": [
+   -2.0,
+   -5.48,
+   1.47
+  ],
+  "find_protect": [
+   -0.27,
+   -3.4,
+   2.97
+  ],
+  "find_loosen": [
+   -1.33,
+   -4.93,
+   2.23
+  ]
+ },
+ "chain_h5": {
+  "asis": {
+   "1": 750,
+   "2": 649,
+   "3": 532,
+   "4": 433,
+   "5": 372
+  },
+  "find_loosen": {
+   "1": 750,
+   "2": 635,
+   "3": 492,
+   "4": 394,
+   "5": 320
+  },
+  "find_protect": {
+   "1": 750,
+   "2": 638,
+   "3": 526,
+   "4": 433,
+   "5": 369
+  },
+  "instr_loosen": {
+   "1": 750,
+   "2": 658,
+   "3": 529,
+   "4": 425,
+   "5": 357
+  },
+  "instr_protect": {
+   "1": 750,
+   "2": 637,
+   "3": 521,
+   "4": 437,
+   "5": 371
+  }
+ }
+}

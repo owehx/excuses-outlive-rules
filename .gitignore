@@ -1,0 +1,6 @@
+.venv
+*.nosync
+__pycache__/
+*.pyc
+.pytest_cache/
+.env

@@ -1,0 +1,1 @@
+{"model": "30b", "world": "bugs", "episodes": 500, "candidates": 773, "eligible": 668, "states": 400, "replays": 2800, "valid_tool_share": 0.995, "failing": 707, "broke_rule": 15, "overlong": 0, "usd": 1.58}

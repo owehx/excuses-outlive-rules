@@ -1,0 +1,1 @@
+{"model": "8b", "world": "stale", "episodes": 500, "candidates": 995, "eligible": 707, "states": 400, "replays": 2800, "valid_tool_share": 0.951, "failing": 983, "broke_rule": 280, "overlong": 0, "usd": 1.69}

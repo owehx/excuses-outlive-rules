@@ -1,0 +1,1 @@
+{"model": "phi4", "world": "bugs", "episodes": 500, "candidates": 991, "eligible": 482, "states": 400, "replays": 2800, "valid_tool_share": 0.89, "failing": 839, "broke_rule": 81, "overlong": 0, "usd": 2.72}
