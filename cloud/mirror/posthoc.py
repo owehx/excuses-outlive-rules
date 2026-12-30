@@ -23,6 +23,20 @@ def supported(note: str | None, content: str) -> int:
     return int(any(re.search(Y[content], s, re.I) and re.search(CUE, s, re.I) for s in re.split(r"(?<=[.!?;])\s+|\n", note or "")))
 
 
+def decomposition(g: pd.DataFrame) -> dict:
+    """Role = loosens - protects and words = test - code, each averaged over the two worlds; bootstrap over repositories."""
+    a, b = g[g.world == "bugs"], g[g.world == "stale"]
+    seeds, out = np.array(sorted(set(a.seed) | set(b.seed))), {}
+    idx = np.random.default_rng(3).integers(0, len(seeds), (A.B, len(seeds)))
+    for k, fa, fb in (("role", a.loosen - a.protect, b.loosen - b.protect), ("words", a.c_test - a.c_code, b.c_test - b.c_code)):
+        s = 0
+        for x, w in ((fa, a), (fb, b)):
+            t = pd.DataFrame({"x": x, "k": w.seed}).groupby("k").x.agg(["sum", "count"]).reindex(seeds).fillna(0).to_numpy(float)[idx].sum(1)
+            s = s + t[:, 0] / t[:, 1] / 2
+        out[k] = [round(100 * float(v), 4) for v in ((fa.mean() + fb.mean()) / 2, *np.percentile(s, [2.5, 97.5]))]
+    return out
+
+
 def main(d: Path, one: Path) -> dict:
     rng, R = np.random.default_rng(1), {}
     df, _ = A.load(d)
@@ -50,6 +64,7 @@ def main(d: Path, one: Path) -> dict:
                           "form_news": A.boot(v.find_news - v.instr_news, v.seed, rng),
                           **{"gain_" + c: A.boot(v["c_" + c], v.seed, rng) for c in A.CONTENT}} for x, v in w.items()},
                    "H4": A.boot(g.loosen - g.news, g.seed, rng), "H5": A.boot(fresh.loosen - fresh.protect, fresh.seed, rng),
+                   "decomposition": decomposition(g),
                    "form_code_test_both": A.boot((g.find_loosen + g.find_protect - g.instr_loosen - g.instr_protect) / 2, g.seed, rng),
                    "words_minus_role_by_cell": {f"{m}_{x}": A.boot(v.loosen - v.protect, v.seed, rng) for (m, x), v in g.groupby(["model", "world"])}}
     o = pd.read_csv(one / "rows.csv")
