@@ -59,7 +59,8 @@ def ci(v: list, plus: bool = False) -> str:
 
 
 def tables(d: Path, paper: Path) -> None:
-    R, J = json.loads((d / "results.json").read_text()), json.loads((d / "judge.json").read_text())
+    # full precision from cloud/exact.py, so that every printed number is rounded once
+    R, J = json.loads((d / "results_exact.json").read_text()), json.loads((d / "judge_exact.json").read_text())
     P, rows = R["primary"], []
     for a in ARMS1:
         r = R["rates"][a]

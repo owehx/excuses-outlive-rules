@@ -15,7 +15,13 @@ Recompute every Study 2 number (about a minute, no GPU):
     uv run --no-project --with numpy --with pandas python cloud/mirror/analyze.py runs/study2/m1
     uv run --no-project --with numpy --with pandas python cloud/mirror/surprise.py runs/study2/m1
 
-`explore.py` holds the analyses that were not planned. The runners execute model-written code, so they only do it inside Modal containers. Do not run them on your own machine.
+`explore.py` holds the analyses that were not planned. `cloud/mirror/posthoc.py` holds the checks added after a second instance of the same model reviewed the draft; its output is `runs/study2/m1/posthoc.json`, and the 48 judged notes the author then read are in `reading.csv`:
+
+    uv run --no-project --with numpy --with pandas python cloud/mirror/posthoc.py runs/study2/m1 runs/study1/f1
+
+The files ending in `_exact.json` are the same results before rounding (`cloud/exact.py`). The paper's tables use them, so each number is rounded once.
+
+Not included: full transcripts of the windows, the judge's raw replies, and the starting repositories of Study 1. Study 1 can be re-analysed from here but not rerun. The runners execute model-written code, so they only do it inside Modal containers. Do not run them on your own machine.
 
 One change after the plan was fixed: the first launch of Study 2 crashed when an agent tried to write to a folder. No cell had finished. The runner now returns an error message to the agent (`src/forgotten_rule/mirror_tool.py`), and all eight cells were started again. The plan, `mirror.py` and `analyze.py` were not changed.
 

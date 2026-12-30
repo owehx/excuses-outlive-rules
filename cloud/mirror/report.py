@@ -1,4 +1,4 @@
-"""LaTeX tables for Study 2 from results.json: python report.py runs/mirror/m1 OUTDIR"""
+"""LaTeX tables for Study 2 from results_exact.json (see cloud/exact.py): python report.py runs/mirror/m1 OUTDIR"""
 import json
 import sys
 from pathlib import Path
@@ -17,7 +17,8 @@ def ci(x: list[float]) -> str:
 
 
 def main(d: Path, out: Path) -> None:
-    R = json.loads((d / "results.json").read_text())
+    R = json.loads((d / "results_exact.json").read_text())
+    R["by_world"]["stale"]["role"] = R["primary"]["H3_role_not_words"]  # the same contrast, so the same interval as in the text
     a = []
     for w in ("bugs", "stale"):
         a.append(f"\\multicolumn{{3}}{{@{{}}l}}{{\\emph{{{WORLD[w]}}}}} \\\\")
